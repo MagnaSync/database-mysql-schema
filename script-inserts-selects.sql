@@ -1,3 +1,4 @@
+
 -- Arquivo de carga inicial, dados de demonstração e consultas do MagnaSync (MySQL).
 -- Execute após rodar script-tabelas.sql em um banco limpo.
 
@@ -101,12 +102,12 @@ INSERT INTO categoria_alerta (classificacao) VALUES
 INSERT INTO funcionario (nome, hospital_id, cargo_id) VALUES
 (
     'Carlos Magno',
-    (SELECT id FROM hospital WHERE nome = 'Hospital_MagnaSync'),
+    (SELECT id FROM hospital WHERE nome = 'Hospital_das_Clinicas'),
     (SELECT id FROM cargo WHERE funcao = 'analista')
 ),
 (
     'Bianca Silva',
-    (SELECT id FROM hospital WHERE nome = 'Hospital_das_Clinicas'),
+    (SELECT id FROM hospital WHERE nome = 'Hospital_MagnaSync'),
     (SELECT id FROM cargo WHERE funcao = 'gerente')
 ),
 (
