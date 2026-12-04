@@ -129,8 +129,8 @@ INSERT INTO contato (telefone, email, fkFuncionario) VALUES
 ),
 (
     '11999990002',
-    'bernardo.analista@magnasync.com',
-    (SELECT id FROM funcionario WHERE nome = 'Bernardo Lopes')
+    'renata@magnasync.com',
+    (SELECT id FROM funcionario WHERE nome = 'Renata Lopes')
 );
 
 -- ============================================================
