@@ -102,7 +102,7 @@ INSERT INTO funcionario (nome, hospital_id, cargo_id) VALUES
 (
     'Carlos Magno',
     (SELECT id FROM hospital WHERE nome = 'Hospital_MagnaSync'),
-    (SELECT id FROM cargo WHERE funcao = 'administrador')
+    (SELECT id FROM cargo WHERE funcao = 'analista')
 ),
 (
     'Bianca Silva',
@@ -110,9 +110,9 @@ INSERT INTO funcionario (nome, hospital_id, cargo_id) VALUES
     (SELECT id FROM cargo WHERE funcao = 'gerente')
 ),
 (
-    'Bernardo Lopes',
+    'Renata Lopes',
     (SELECT id FROM hospital WHERE nome = 'Hospital_das_Clinicas'),
-    (SELECT id FROM cargo WHERE funcao = 'analista')
+    (SELECT id FROM cargo WHERE funcao = 'administrador')
 );
 
 -- Contatos iniciais
